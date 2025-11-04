@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>D2tech Store</title>
+  </head>
+  <body>
+    <header>
+      <h1 class="logo">D2tech Store</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Produtos</a></li>
+          <li><a href="#">Contatos</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+
+      <div class="tech-circle">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+      </div>
+
+      <div class="list">
+        <div class="item active">
+          <div class="product-img">
+            <img src="./images/product_iphone13-removebg-preview.png"
+              alt="iPhone 13 - Meia-noite" />
+          </div>
+          <div class="content">
+            <p class="product-tag">Oferta exclusiva!</p>
+            <p class="product-name">Apple iPhone 13 (128 GB) - Meia-noite</p>
+            <p class="product-price">R$2.815,12</p>
+            <p class="product-price-old">De: R$3.887,78</p>
+            <p class="description">
+              Câmera profissional, bateria que dura o dia todo e um design icônico da Apple.
+            </p>
+            <button class="btn-product-view">Ver produto</button>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="product-img">
+            <img src="./images/product_notebook_Asus-removebg-preview.png"
+              alt="Notebook ASUS Vivobook Go" />
+          </div>
+          <div class="content">
+            <p class="product-tag">Oferta exclusiva!</p>
+            <p class="product-name">
+              Notebook ASUS Vivobook Go 15 - Intel Core i3
+            </p>
+            <p class="product-price">R$2.173,87</p>
+            <p class="product-price-old">De: R$2.395,00</p>
+            <p class="description">
+              Perfeito pra estudar, trabalhar e ver séries com ótimo desempenho.
+            </p>
+            <button class="btn-product-view">Ver produto</button>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="product-img">
+            <img src="./images/product_play5-removebg-preview.png"
+              alt="PlayStation 5 Slim Edição Digital" />
+          </div>
+          <div class="content">
+            <p class="product-tag">Oferta exclusiva!</p>
+            <p class="product-name">PlayStation®5 Slim Edição Digital</p>
+            <p class="product-price">R$3.660,40</p>
+            <p class="product-price-old">De: R$3.999,00</p>
+            <p class="description">
+              Gráficos incríveis, velocidade absurda e experiência imersiva.
+            </p>
+            <button class="btn-product-view">Ver produto</button>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="product-img">
+            <img src="./images/product_speakerJBL-removebg-preview.png"
+              alt="JBL Caixa de Som Bluetooth Go" />
+          </div>
+          <div class="content">
+            <p class="product-tag">Oferta exclusiva!</p>
+            <p class="product-name">JBL Go Bluetooth Preta</p>
+            <p class="product-price">R$185,99</p>
+            <p class="description">
+              Graves fortes, volume alto e liberdade com Bluetooth. Ideal para qualquer rolê!
+            </p>
+            <button class="btn-product-view">Ver produto</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="arrows">
+        <button class="arrow-btn" id="prev" aria-label="Produto anterior">
+          &lt;
+        </button>
+
+        <button class="arrow-btn" id="next" aria-label="Próximo produto">
+          &gt;
+        </button>
+      </div>
+
+      <div class="indicators">
+        <div class="dots">
+          <div class="dot active"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
